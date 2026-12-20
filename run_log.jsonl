@@ -160,3 +160,4 @@
 {"time": "2026-12-19 11:53:28", "mode": "depart", "state": "idle", "daily_limit": true, "claim_status": null, "claim_raw": null, "depart_status": null, "depart_raw": null, "energy": 7, "gas": null, "gas_raw": null}
 {"time": "2026-12-20 05:57:45", "mode": "claim", "state": "idle", "daily_limit": true, "claim_status": null, "claim_raw": null, "depart_status": null, "depart_raw": null, "energy": 7, "gas": null, "gas_raw": null}
 {"time": "2026-12-20 06:03:32", "mode": "depart", "state": "idle", "daily_limit": true, "claim_status": null, "claim_raw": null, "depart_status": null, "depart_raw": null, "energy": 7, "gas": null, "gas_raw": null}
+{"time": "2026-12-20 11:58:56", "mode": "depart", "state": "idle", "daily_limit": true, "claim_status": null, "claim_raw": null, "depart_status": null, "depart_raw": null, "energy": 7, "gas": null, "gas_raw": null}
